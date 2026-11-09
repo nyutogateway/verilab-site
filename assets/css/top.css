@@ -359,17 +359,6 @@
   align-items: flex-start;
 }
 
-/* 細い英字のラベル（メインビジュアルと同じ書体） */
-.concept__label {
-  font-family: var(--f-hero);
-  font-size: 0.75rem;
-  font-weight: 300;
-  line-height: 1;
-  letter-spacing: 0.4em;
-  text-transform: uppercase;
-  color: var(--c-accent);
-}
-
 .concept__title {
   margin-top: 24px;
   font-size: var(--fs-xl);
