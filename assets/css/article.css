@@ -280,54 +280,6 @@
   }
 }
 
-/* ---------- 章と章の間のアイキャッチ ---------- */
-/* 画面の端から端まで、線だけの細い英字がゆっくり流れる帯 */
-.eyecatch {
-  width: 100vw;
-  margin-left: calc(50% - 50vw);
-  overflow: hidden;
-  padding-block: 8px;
-}
-
-.eyecatch__track {
-  display: flex;
-  align-items: center;
-  width: max-content;
-  animation: marquee 48s linear infinite;
-}
-
-.eyecatch--reverse .eyecatch__track {
-  animation-direction: reverse;
-}
-
-.eyecatch__word {
-  padding-inline: clamp(24px, 3vw, 48px);
-  font-family: var(--f-hero);
-  font-size: clamp(3rem, 1.6rem + 6vw, 8rem);
-  font-weight: 300;
-  line-height: 1.2;
-  letter-spacing: 0.12em;
-  white-space: nowrap;
-  color: var(--c-line-none);
-  -webkit-text-stroke: 1px var(--c-sky);
-}
-
-/* 言葉と言葉の間の水滴 */
-.eyecatch__dot {
-  flex: none;
-  width: 14px;
-  height: 14px;
-  border-radius: 50%;
-  background: radial-gradient(circle at 35% 30%, var(--c-white) 0%, var(--c-white) 45%, var(--c-drop-edge) 100%);
-  box-shadow: var(--shadow-drop);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .eyecatch__track {
-    animation: none;
-  }
-}
-
 /* ---------- クリニック情報 ---------- */
 .clinic {
   padding-top: 128px;
